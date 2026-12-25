@@ -1,0 +1,12 @@
+# Dépendances de l'application Streamlit (ordinateur personnel, CPU suffit)
+streamlit>=1.50
+torch>=2.2
+transformers>=4.40
+sentencepiece>=0.2
+numpy>=1.26
+pandas>=2.0
+Pillow>=10.0
+pytesseract>=0.3.10
+easyocr>=1.7          # OCR installé par pip (utilisé si Tesseract n'est pas installé)
+pdfplumber>=0.11
+# Logiciel à installer à part : Tesseract OCR avec la langue française (voir app/LISEZMOI.md)

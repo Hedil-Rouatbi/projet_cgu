@@ -1,0 +1,23 @@
+EXEMPLES POUR TESTER L'APPLICATION (contrat fictif « AppExemple », inventé pour le test)
+
+1_capture_debut.png + 2_capture_suite.png  -> onglet « Captures d'écran », déposer les DEUX ensemble.
+   Elles se chevauchent (même phrase sur le service clientèle) : la phrase ne doit apparaître qu'une fois.
+   Clauses attendues : contrat par utilisation (art. 2), limitation de responsabilité (art. 3),
+   modification unilatérale (art. 4), résiliation unilatérale (art. 5), juridiction (art. 6, tribunaux de Tunis).
+   Phrases normales : art. 1 et le service clientèle.
+
+3_photo_de_travers.jpg -> onglet « Document » : photo inclinée de 3 degrés, floue ; l'outil la redresse.
+
+4_contrat_test.pdf -> onglet « Document ».
+   Clauses attendues : limitation de responsabilité (art. 3), suppression de contenu (art. 4),
+   modification unilatérale (art. 5), loi applicable (art. 6, droit français), arbitrage (art. 7).
+   Phrases normales : titre, art. 1, art. 2.
+
+5_hors_perimetre.png -> onglet « Captures d'écran » : une recette de cuisine ; l'outil doit refuser
+   (« Ce texte ne ressemble pas à des conditions d'utilisation »).
+
+1_capture_debut.txt -> texte exact de la capture 1 : à mettre avec 1_capture_debut.png dans
+   demo/captures_test/ pour mesurer le CER (notebook 10, partie 9).
+
+Les clauses « attendues » sont celles que le texte a été écrit pour contenir. Le modèle peut en rater
+ou en ajouter : c'est justement ce que le test permet d'observer (à commenter dans le rapport).

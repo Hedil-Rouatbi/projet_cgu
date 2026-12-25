@@ -1,0 +1,10 @@
+@"
+.venv/
+venv/
+__pycache__/
+*.pyc
+modeles/
+donnees/
+resultats/
+.streamlit/secrets.toml
+"@ | Set-Content -Encoding utf8 .gitignore
